@@ -1,0 +1,1439 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Звіт для батьків — Квітень 2026 · ШКМ · Група 2024-1</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f7f3ee;
+        --surface: #ffffff;
+        --accent: #d4521a;
+        --accent2: #f0a060;
+        --ink: #1a1512;
+        --ink2: #6b5c50;
+        --ink3: #b0a098;
+        --border: #e5ddd6;
+        --tag: #fdeee4;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Outfit", sans-serif;
+        font-weight: 300;
+        overflow-x: hidden;
+      }
+
+      /* ══ NAV ════════════════════════════════════════════════════ */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.9rem 2rem;
+        background: rgba(247, 243, 238, 0.88);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .logo-slot {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        text-decoration: none;
+      }
+
+      .logo-img,
+      .footer__logo {
+        width: 62%;
+        max-width: 250px;
+        /* height: 44px; */
+        border-radius: 8px;
+        /* background: linear-gradient(135deg, #f0e8df 0%, #e0d0c4 100%); */
+        border: 1.5px dashed var(--accent2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.55rem;
+        color: var(--ink3);
+        text-align: center;
+        line-height: 1.2;
+        font-family: "Outfit", sans-serif;
+        font-weight: 400;
+        letter-spacing: 0.02em;
+        padding: 4px;
+        overflow: hidden;
+        flex-shrink: 0;
+        transition: border-style 0.2s;
+      }
+
+      .logo-img:hover {
+        border-style: solid;
+      }
+
+      .logo-text {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--ink);
+        letter-spacing: 0.02em;
+      }
+
+      .logo-text span {
+        color: var(--accent);
+      }
+
+      .nav-badge {
+        font-size: 0.7rem;
+        font-weight: 500;
+        color: var(--accent);
+        background: var(--tag);
+        border: 1px solid #f0c0a0;
+        padding: 0.25rem 0.7rem;
+        border-radius: 20px;
+        letter-spacing: 0.05em;
+      }
+
+      /* ══ HERO ═══════════════════════════════════════════════════ */
+      .hero {
+        padding-top: 68px;
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 70% 50% at 80% 20%,
+            #fde8d8 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 50% 40% at 10% 80%,
+            #faeee0 0%,
+            transparent 55%
+          );
+        z-index: 0;
+      }
+
+      .hero-decoration {
+        position: absolute;
+        top: 80px;
+        right: -40px;
+        width: 340px;
+        height: 340px;
+        border-radius: 50%;
+        border: 1px solid #e8cfc0;
+        opacity: 0.5;
+        z-index: 0;
+      }
+
+      .hero-decoration::after {
+        content: "";
+        position: absolute;
+        top: 30px;
+        left: 30px;
+        right: 30px;
+        bottom: 30px;
+        border-radius: 50%;
+        border: 1px solid #e0c8b8;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 3.5rem 1.5rem 2rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-eyebrow::before,
+      .hero-eyebrow::after {
+        content: "";
+        height: 1px;
+        background: var(--accent);
+        opacity: 0.4;
+      }
+
+      .hero-eyebrow::before {
+        width: 20px;
+      }
+      .hero-eyebrow::after {
+        width: 20px;
+      }
+
+      h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2.8rem, 9vw, 5rem);
+        font-weight: 700;
+        line-height: 1.05;
+        color: var(--ink);
+        margin-bottom: 0.3rem;
+      }
+
+      h1 em {
+        font-style: italic;
+        color: var(--accent);
+      }
+
+      .hero-sub {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.3rem, 4vw, 2rem);
+        font-weight: 400;
+        font-style: italic;
+        color: var(--ink2);
+        margin-bottom: 2rem;
+      }
+
+      .hero-desc {
+        max-width: 500px;
+        font-size: 0.97rem;
+        color: var(--ink2);
+        line-height: 1.8;
+        margin-bottom: 2.5rem;
+      }
+
+      .hero-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .stat {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 0.9rem 1.3rem;
+        min-width: 120px;
+        transition:
+          box-shadow 0.2s,
+          transform 0.2s;
+      }
+
+      .stat:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(200, 130, 80, 0.12);
+      }
+
+      .stat-num {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--accent);
+        line-height: 1;
+      }
+
+      .stat-label {
+        font-size: 0.72rem;
+        color: var(--ink3);
+        margin-top: 0.25rem;
+        letter-spacing: 0.05em;
+      }
+
+      .scroll-hint {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.75rem;
+        color: var(--ink3);
+        margin-top: 3rem;
+        animation: bounce 2s infinite;
+      }
+
+      .scroll-hint::before {
+        content: "";
+        display: block;
+        width: 1px;
+        height: 32px;
+        background: linear-gradient(
+          to bottom,
+          transparent,
+          var(--accent3, #d4521a)
+        );
+        opacity: 0.4;
+      }
+
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(4px);
+        }
+      }
+
+      /* ══ MEDIA SECTION ══════════════════════════════════════════ */
+      .media-section {
+        background: var(--ink);
+        padding: 4rem 1.5rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .media-section::before {
+        content: "";
+        position: absolute;
+        top: -1px;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: var(--bg);
+        clip-path: ellipse(55% 100% at 50% 0%);
+      }
+
+      .media-inner {
+        max-width: 780px;
+        margin: 0 auto;
+      }
+
+      .media-label {
+        font-size: 0.7rem;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent2);
+        margin-bottom: 0.8rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .media-label::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .media-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.8rem, 5vw, 2.6rem);
+        font-weight: 600;
+        color: #fff;
+        margin-bottom: 1.8rem;
+        line-height: 1.2;
+      }
+
+      /* MEDIA PLACEHOLDER — swap src for real photo/video */
+      .media-frame {
+        width: 100%;
+        aspect-ratio: 16/9;
+        border-radius: 8px;
+        background: #2a2420;
+        border: 1px solid rgba(255, 255, 255, 0.07);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+      }
+
+      /* ── якщо підставити реальне зображення: замінити src нижче ── */
+      .media-frame img,
+      .media-frame video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        /* object-fit: cover; */
+        border-radius: 8px;
+      }
+
+      .media-placeholder-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: rgba(212, 82, 26, 0.15);
+        border: 1.5px solid rgba(212, 82, 26, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        position: relative;
+        z-index: 1;
+        transition:
+          transform 0.2s,
+          background 0.2s;
+      }
+
+      .media-frame:hover .media-placeholder-icon {
+        transform: scale(1.1);
+        background: rgba(212, 82, 26, 0.25);
+      }
+
+      .media-placeholder-text {
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.4);
+        text-align: center;
+        position: relative;
+        z-index: 1;
+        line-height: 1.6;
+      }
+
+      .media-placeholder-text strong {
+        display: block;
+        color: rgba(255, 255, 255, 0.75);
+        font-weight: 500;
+        margin-bottom: 0.2rem;
+      }
+
+      .media-caption {
+        margin-top: 1rem;
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.35);
+        text-align: center;
+      }
+
+      /* ══ CONTENT SECTION ════════════════════════════════════════ */
+      .content-section {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 4rem 1.5rem;
+      }
+
+      .section-intro {
+        margin-bottom: 3rem;
+      }
+
+      .eyebrow {
+        font-size: 0.7rem;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 0.8rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .eyebrow::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--border);
+      }
+
+      .section-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.8rem, 5vw, 2.5rem);
+        font-weight: 700;
+        color: var(--ink);
+        line-height: 1.2;
+      }
+
+      /* ══ TIMELINE / TOPICS ══════════════════════════════════════ */
+      .timeline {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        position: relative;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 22px;
+        top: 12px;
+        bottom: 12px;
+        width: 1px;
+        background: linear-gradient(
+          to bottom,
+          var(--accent) 0%,
+          var(--accent2) 50%,
+          var(--border) 100%
+        );
+      }
+
+      .topic {
+        display: grid;
+        grid-template-columns: 46px 1fr;
+        gap: 0 1.25rem;
+        position: relative;
+        padding-bottom: 2.5rem;
+        animation: fadeLeft 0.5s ease both;
+      }
+
+      .topic:last-child {
+        padding-bottom: 0;
+      }
+
+      .topic:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+      .topic:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+      .topic:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+      .topic:nth-child(4) {
+        animation-delay: 0.4s;
+      }
+
+      @keyframes fadeLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      .topic-dot {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background: var(--surface);
+        border: 2px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        z-index: 1;
+        transition:
+          border-color 0.2s,
+          transform 0.2s;
+      }
+
+      .topic:hover .topic-dot {
+        border-color: var(--accent);
+        transform: scale(1.05);
+      }
+
+      .topic-body {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 1.4rem 1.5rem;
+        transition:
+          box-shadow 0.2s,
+          border-color 0.2s;
+      }
+
+      .topic:hover .topic-body {
+        border-color: #e0c5b5;
+        box-shadow: 0 6px 24px rgba(180, 100, 50, 0.08);
+      }
+
+      .topic-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--ink);
+        margin-bottom: 0.5rem;
+      }
+
+      .topic-text {
+        font-size: 0.9rem;
+        color: var(--ink2);
+        line-height: 1.8;
+      }
+
+      /* ══ METHODS GRID ═══════════════════════════════════════════ */
+      .methods-wrap {
+        margin-top: 1rem;
+      }
+
+      .methods-label {
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--ink3);
+        margin-bottom: 0.6rem;
+      }
+
+      .methods-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+      }
+
+      .mtag {
+        background: var(--tag);
+        border: 1px solid #f0c0a0;
+        color: var(--accent);
+        font-family: "Courier New", monospace;
+        font-size: 0.78rem;
+        padding: 0.2rem 0.55rem;
+        border-radius: 4px;
+        transition:
+          background 0.15s,
+          transform 0.15s;
+        cursor: default;
+      }
+
+      .mtag:hover {
+        background: #fddcc8;
+        transform: translateY(-1px);
+      }
+
+      /* ══ CREATIVE BLOCK ═════════════════════════════════════════ */
+      .creative-block {
+        background: linear-gradient(135deg, #fff5ee 0%, #fde8d8 100%);
+        border: 1.5px solid #f0c0a0;
+        border-radius: 10px;
+        padding: 2rem 1.75rem;
+        margin-top: 2rem;
+        position: relative;
+        overflow: hidden;
+        animation: fadeLeft 0.5s 0.45s ease both;
+      }
+
+      .creative-block::before {
+        content: "✦";
+        position: absolute;
+        top: -10px;
+        right: 20px;
+        font-size: 5rem;
+        color: var(--accent2);
+        opacity: 0.12;
+        line-height: 1;
+        pointer-events: none;
+      }
+
+      .creative-block .eyebrow {
+        margin-bottom: 0.5rem;
+      }
+      .creative-block .eyebrow::after {
+        background: #f0c0a0;
+      }
+
+      .creative-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: var(--ink);
+        margin-bottom: 0.6rem;
+      }
+
+      .creative-text {
+        font-size: 0.9rem;
+        color: var(--ink2);
+        line-height: 1.8;
+        margin-bottom: 1.2rem;
+      }
+
+      .creative-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 0.75rem;
+      }
+
+      .ci {
+        background: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(212, 82, 26, 0.15);
+        border-radius: 6px;
+        padding: 0.85rem 1rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.6rem;
+        font-size: 0.87rem;
+        color: var(--ink);
+      }
+
+      .ci-icon {
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        margin-top: 0.05rem;
+      }
+
+      /* ══ CREATIVE LINKS ═════════════════════════════════════════ */
+      .creative-links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-top: 1.4rem;
+      }
+
+      .clink-card {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        background: rgba(255, 255, 255, 0.75);
+        border: 1px solid rgba(212, 82, 26, 0.18);
+        border-radius: 8px;
+        padding: 0.9rem 1rem;
+        transition:
+          box-shadow 0.2s,
+          transform 0.2s;
+      }
+
+      .clink-card:hover {
+        box-shadow: 0 4px 16px rgba(180, 80, 30, 0.1);
+        transform: translateY(-1px);
+      }
+
+      .clink-icon {
+        font-size: 1.4rem;
+        flex-shrink: 0;
+        width: 38px;
+        text-align: center;
+      }
+
+      .clink-info {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .clink-label {
+        font-size: 0.82rem;
+        font-weight: 500;
+        color: var(--ink);
+        margin-bottom: 0.1rem;
+      }
+
+      .clink-desc {
+        font-size: 0.75rem;
+        color: var(--ink3);
+      }
+
+      .clink-btn {
+        display: inline-block;
+        background: var(--accent);
+        color: #fff;
+        font-size: 0.75rem;
+        font-weight: 500;
+        padding: 0.4rem 0.9rem;
+        border-radius: 4px;
+        text-decoration: none;
+        white-space: nowrap;
+        transition:
+          background 0.15s,
+          transform 0.15s;
+        flex-shrink: 0;
+      }
+
+      .clink-btn:hover {
+        background: #b8441a;
+        transform: scale(1.03);
+      }
+
+      /* ══ SUMMARY BANNER ═════════════════════════════════════════ */
+      .summary-banner {
+        background: var(--ink);
+        border-radius: 10px;
+        padding: 2.5rem 2rem;
+        margin-top: 3rem;
+        position: relative;
+        overflow: hidden;
+        animation: fadeLeft 0.5s 0.55s ease both;
+      }
+
+      .summary-banner::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(212, 82, 26, 0.25) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .summary-banner .eyebrow {
+        color: var(--accent2);
+      }
+      .summary-banner .eyebrow::after {
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .summary-banner .section-title {
+        color: #fff;
+        margin-bottom: 0.8rem;
+      }
+
+      .summary-banner p {
+        font-size: 0.95rem;
+        color: rgba(255, 255, 255, 0.65);
+        line-height: 1.8;
+      }
+
+      .summary-banner p strong {
+        color: var(--accent2);
+        font-weight: 500;
+      }
+
+      /* ══ FOOTER ═════════════════════════════════════════════════ */
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 2rem 1.5rem;
+        text-align: center;
+      }
+
+      .footer-inner {
+        max-width: 780px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .footer-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .footer-logo {
+        width: 32px;
+        height: 32px;
+        border-radius: 6px;
+        background: var(--tag);
+        border: 1px dashed var(--accent2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.45rem;
+        color: var(--ink3);
+        text-align: center;
+        line-height: 1.2;
+      }
+
+      .footer-name {
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: var(--ink2);
+      }
+
+      .footer-copy {
+        font-size: 0.78rem;
+        color: var(--ink3);
+      }
+
+      /* ══ RESPONSIVE ═════════════════════════════════════════════ */
+      @media (max-width: 560px) {
+        nav {
+          padding: 0.75rem 1.1rem;
+        }
+        .logo-text {
+          font-size: 0.95rem;
+        }
+        .hero-inner {
+          padding: 2.5rem 1.1rem 1.5rem;
+        }
+        .content-section {
+          padding: 2.5rem 1.1rem;
+        }
+        .timeline::before {
+          left: 21px;
+        }
+        .creative-items {
+          grid-template-columns: 1fr;
+        }
+        .summary-banner {
+          padding: 1.75rem 1.25rem;
+        }
+        .media-section {
+          padding: 3rem 1.1rem;
+        }
+      }
+      /* ══ MODAL ══════════════════════════════════════════════════ */
+      .modal-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        background: rgba(20, 14, 10, 0.85);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+
+      .modal-overlay.is-open {
+        opacity: 1;
+        pointer-events: all;
+      }
+
+      .modal-box {
+        position: relative;
+        background: #1a1512;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        width: 100%;
+        max-width: 860px;
+        max-height: 90svh;
+        overflow: hidden;
+        transform: translateY(20px) scale(0.97);
+        transition: transform 0.3s ease;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .modal-overlay.is-open .modal-box {
+        transform: translateY(0) scale(1);
+      }
+
+      .modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem 1.25rem 0.75rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        flex-shrink: 0;
+      }
+
+      .modal-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: #fff;
+      }
+
+      .modal-subtitle {
+        font-size: 0.72rem;
+        color: rgba(255, 255, 255, 0.35);
+        margin-top: 0.1rem;
+      }
+
+      .modal-close {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 1.1rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background 0.2s,
+          color 0.2s;
+        flex-shrink: 0;
+        line-height: 1;
+      }
+
+      .modal-close:hover {
+        background: rgba(212, 82, 26, 0.25);
+        color: #fff;
+      }
+
+      .modal-body {
+        flex: 1;
+        overflow: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+      }
+
+      .modal-body img {
+        max-width: 100%;
+        max-height: 75svh;
+        border-radius: 6px;
+        object-fit: contain;
+        display: block;
+      }
+
+      .modal-body video {
+        max-width: 100%;
+        max-height: 75svh;
+        border-radius: 6px;
+        display: block;
+        background: #000;
+      }
+      button {
+        border: 0;
+      }
+      /* ══ RESPONSIVE ═════════════════════════════════════════════ */
+      @media (max-width: 560px) {
+        nav {
+          padding: 0.75rem 1.1rem;
+        }
+        .logo-text {
+          font-size: 0.95rem;
+        }
+        .hero-inner {
+          padding: 2.5rem 1.1rem 1.5rem;
+        }
+        .content-section {
+          padding: 2.5rem 1.1rem;
+        }
+        .timeline::before {
+          left: 21px;
+        }
+        .creative-items {
+          grid-template-columns: 1fr;
+        }
+        .summary-banner {
+          padding: 1.75rem 1.25rem;
+        }
+        .media-section {
+          padding: 3rem 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a class="logo-slot" href="#">
+        <img src="./logo.png" alt="" class="logo-img" />
+      </a>
+      <span class="nav-badge">Група 2024-1</span>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-decoration"></div>
+      <div class="hero-inner">
+        <div class="hero-eyebrow">Школа Комп'ютерної Майстерності</div>
+        <h1>Звіт<br /><em>для батьків</em></h1>
+        <p class="hero-sub">Група 2024-1 · Квітень 2026</p>
+        <p class="hero-desc">
+          Упродовж квітня учні групи 2024-1 розпочали вивчення нового важливого
+          модуля — технології <strong>CSS Flexbox</strong>, яка використовується
+          для сучасного та зручного розміщення елементів на вебсторінці.
+        </p>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">6+</div>
+            <div class="stat-label">тем Flexbox</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">BEM</div>
+            <div class="stat-label">методологія</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">Team</div>
+            <div class="stat-label">командна робота</div>
+          </div>
+        </div>
+        <div class="scroll-hint">гортайте вниз</div>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section class="media-section">
+      <div class="media-inner">
+        <div class="media-label">Наша група</div>
+        <h2 class="media-title">Відео<br />з наших занять</h2>
+
+        <!--
+        ═══════════════════════════════════════════════════
+        ЯК ПІДСТАВИТИ ФОТО:
+          замініть вміст .media-frame на:
+          <img src="your-photo.jpg" alt="Група 2023/1" />
+
+        ЯК ПІДСТАВИТИ ВІДЕО:
+          <video src="your-video.mp4" controls poster="preview.jpg"></video>
+          або YouTube iframe:
+          <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                  frameborder="0" allowfullscreen
+                  style="position:absolute;inset:0;width:100%;height:100%;border-radius:8px">
+          </iframe>
+        ═══════════════════════════════════════════════════
+      -->
+        <div
+          class="media-frame"
+          onclick="this.style.border = '1px solid rgba(212,82,26,0.4)'"
+        >
+          <video src="./0053d0a0d8af461d9fc34a8a8c15e334.MOV" controls></video>
+        </div>
+        <p class="media-caption">
+          Група 2024-1 · Школа Комп'ютерної Майстерності
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="content-section">
+      <div class="section-intro">
+        <div class="eyebrow">Що вивчали</div>
+        <h2 class="section-title">Теми місяця</h2>
+      </div>
+
+      <!-- TIMELINE -->
+      <div class="timeline">
+        <div class="topic">
+          <div class="topic-dot">📐</div>
+          <div class="topic-body">
+            <div class="topic-title">Основи CSS Flexbox</div>
+            <div class="topic-text">
+              Учні ознайомилися з основними поняттями Flexbox та вивчили
+              властивість
+              <code
+                style="
+                  background: var(--tag);
+                  padding: 0.1em 0.4em;
+                  border-radius: 3px;
+                  font-size: 0.85em;
+                  color: var(--accent);
+                "
+                >display: flex</code
+              >. Розглянули поняття flex-контейнер, flex-елемент, головна вісь
+              (main axis) та поперечна вісь (cross axis).
+            </div>
+          </div>
+        </div>
+
+        <div class="topic">
+          <div class="topic-dot">↔️</div>
+          <div class="topic-body">
+            <div class="topic-title">flex-direction та justify-content</div>
+            <div class="topic-text">
+              Окрему увагу приділили властивості
+              <code
+                style="
+                  background: var(--tag);
+                  padding: 0.1em 0.4em;
+                  border-radius: 3px;
+                  font-size: 0.85em;
+                  color: var(--accent);
+                "
+                >flex-direction</code
+              >
+              та її значенням:
+            </div>
+            <div class="methods-wrap">
+              <div class="methods-grid">
+                <span class="mtag">row</span>
+                <span class="mtag">row-reverse</span>
+                <span class="mtag">column</span>
+                <span class="mtag">column-reverse</span>
+              </div>
+            </div>
+            <div class="topic-text" style="margin-top: 0.75rem">
+              Також опрацювали властивість
+              <code
+                style="
+                  background: var(--tag);
+                  padding: 0.1em 0.4em;
+                  border-radius: 3px;
+                  font-size: 0.85em;
+                  color: var(--accent);
+                "
+                >justify-content</code
+              >
+              та її значення:
+            </div>
+            <div class="methods-wrap">
+              <div class="methods-grid">
+                <span class="mtag">center</span>
+                <span class="mtag">flex-start</span>
+                <span class="mtag">flex-end</span>
+                <span class="mtag">space-between</span>
+                <span class="mtag">space-around</span>
+                <span class="mtag">space-evenly</span>
+              </div>
+            </div>
+            <div class="topic-text" style="margin-top: 0.75rem">
+              Учні застосовували ці властивості під час створення макетів
+              сторінок та закріплювали знання у практичних завданнях.
+            </div>
+          </div>
+        </div>
+
+        <div class="topic">
+          <div class="topic-dot">🏷️</div>
+          <div class="topic-body">
+            <div class="topic-title">BEM-методологія</div>
+            <div class="topic-text">
+              Учні познайомилися з BEM-методологією та почали використовувати її
+              для правильного й зрозумілого написання класів у коді.
+            </div>
+          </div>
+        </div>
+
+        <div class="topic">
+          <div class="topic-dot">📦</div>
+          <div class="topic-body">
+            <div class="topic-title">
+              Блокова модель CSS та одиниці вимірювання
+            </div>
+            <div class="topic-text">
+              У межах теми верстки вивчено блокову модель CSS та її значення:
+            </div>
+            <div class="methods-wrap">
+              <div class="methods-grid">
+                <span class="mtag">border-box</span>
+                <span class="mtag">content-box</span>
+              </div>
+            </div>
+            <div class="topic-text" style="margin-top: 0.75rem">
+              Учні навчилися правильно скидати стандартні стилі браузера, а
+              також опрацювали відносні одиниці вимірювання —
+              <span
+                class="mtag"
+                style="
+                  display: inline-block;
+                  background: var(--tag);
+                  border: 1px solid #f0c0a0;
+                  color: var(--accent);
+                  font-family: monospace;
+                  font-size: 0.78rem;
+                  padding: 0.15rem 0.5rem;
+                  border-radius: 4px;
+                "
+                >%</span
+              >, які допомагають робити вебсторінки гнучкими для різних
+              пристроїв.
+            </div>
+          </div>
+        </div>
+
+        <div class="topic">
+          <div class="topic-dot">🤝</div>
+          <div class="topic-body">
+            <div class="topic-title">Hard skills & Soft skills</div>
+            <div class="topic-text">
+              Протягом місяця учні розвивали не лише технічні навички, а й soft
+              skills. Під час групової роботи вони проявляли ініціативність,
+              вчилися співпрацювати, комунікувати, планувати спільну діяльність
+              та розвивали креативність.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- /timeline -->
+
+      <!-- CREATIVE -->
+      <div class="creative-block">
+        <div class="eyebrow">Творча командна робота</div>
+        <div class="creative-title">🎉 До дня народження ШКМ</div>
+        <p class="creative-text">
+          До дня народження ШКМ учні виконували творчу командну роботу. Вони:
+        </p>
+        <div class="creative-items">
+          <div class="ci">
+            <span class="ci-icon">🖼️</span> Створили святковий плакат
+          </div>
+          <div class="ci">
+            <span class="ci-icon">🎬</span> Записали відеопривітання
+          </div>
+          <div class="ci">
+            <span class="ci-icon">💻</span> Розробили вебсторінку за допомогою
+            CSS Flexbox
+          </div>
+        </div>
+
+        <!-- MEDIA LINKS -->
+        <div class="creative-links">
+          <!-- POSTER -->
+          <div class="clink-card">
+            <div class="clink-icon">🖼️</div>
+            <div class="clink-info">
+              <div class="clink-label">Плакат</div>
+              <div class="clink-desc">
+                Святковий плакат до дня народження ШКМ
+              </div>
+            </div>
+            <button onclick="openModal('modal-poster')" class="clink-btn">
+              Переглянути
+            </button>
+          </div>
+
+          <!-- VIDEO -->
+          <div class="clink-card">
+            <div class="clink-icon">🎬</div>
+            <div class="clink-info">
+              <div class="clink-label">Відеопривітання</div>
+              <div class="clink-desc">Відео від групи 2024-1</div>
+            </div>
+            <button onclick="openModal('modal-video')" class="clink-btn">
+              Дивитись
+            </button>
+          </div>
+
+          <!-- WEBSITE -->
+          <div class="clink-card">
+            <div class="clink-icon">🌐</div>
+            <div class="clink-info">
+              <div class="clink-label">Вебсторінка</div>
+              <div class="clink-desc">Творча робота учнів на CSS Flexbox</div>
+            </div>
+            <a
+              href="https://roman24-git.github.io/Shkm_birthday/"
+              target="_blank"
+              class="clink-btn"
+              >Відкрити сайт</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- SUMMARY -->
+      <div class="summary-banner">
+        <div class="eyebrow">Підсумок місяця</div>
+        <h2 class="section-title">Впевнений прогрес 🚀</h2>
+        <p>
+          Учні активно працювали,
+          <strong>успішно освоювали новий модуль</strong> та показали хороші
+          результати як у технічній, так і в командній роботі.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="./logo.png" alt="" class="footer__logo" />
+        </div>
+        <span class="footer-copy">© 2026 · Група 2024-1 · Квітень</span>
+      </div>
+    </footer>
+    <!-- MODAL: POSTER -->
+    <div
+      class="modal-overlay"
+      id="modal-poster"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Плакат"
+    >
+      <div class="modal-box">
+        <div class="modal-header">
+          <div>
+            <div class="modal-title">🖼️ Святковий плакат</div>
+            <div class="modal-subtitle">
+              До дня народження ШКМ · Група 2024-1
+            </div>
+          </div>
+          <button
+            class="modal-close"
+            onclick="closeModal('modal-poster')"
+            aria-label="Закрити"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <img
+            src="./photo_2026-05-01 15.46.34.jpeg"
+            alt="Святковий плакат до дня народження ШКМ"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: VIDEO -->
+    <div
+      class="modal-overlay"
+      id="modal-video"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Відеопривітання"
+    >
+      <div class="modal-box">
+        <div class="modal-header">
+          <div>
+            <div class="modal-title">🎬 Відеопривітання</div>
+            <div class="modal-subtitle">Відео від групи 2024-1</div>
+          </div>
+          <button
+            class="modal-close"
+            onclick="closeModal('modal-video')"
+            aria-label="Закрити"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <video src="./IMG_8444 (1).MOV" controls playsinline></video>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function openModal(id) {
+        const overlay = document.getElementById(id);
+        overlay.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal(id) {
+        const overlay = document.getElementById(id);
+        overlay.classList.remove("is-open");
+        document.body.style.overflow = "";
+        // Pause video when closing
+        const video = overlay.querySelector("video");
+        if (video) {
+          video.pause();
+        }
+      }
+
+      // Close on backdrop click
+      document.querySelectorAll(".modal-overlay").forEach((overlay) => {
+        overlay.addEventListener("click", (e) => {
+          if (e.target === overlay) closeModal(overlay.id);
+        });
+      });
+
+      // Close on Escape key
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          document
+            .querySelectorAll(".modal-overlay.is-open")
+            .forEach((o) => closeModal(o.id));
+        }
+      });
+    </script>
+  </body>
+</html>
